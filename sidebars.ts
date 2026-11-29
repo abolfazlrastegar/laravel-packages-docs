@@ -1,0 +1,2 @@
+import type { SidebarsConfig } from '@docusaurus/plugin-content-docs';
+const sidebars: SidebarsConfig = { packages: ['intro',{type:'category',label:'Laravel SMS',link:{type:'doc',id:'laravel-sms/overview'},items:[]},{type:'category',label:'Laravel Payments',link:{type:'doc',id:'laravel-payments/overview'},items:[]},{type:'category',label:'Laravel Discount',link:{type:'doc',id:'laravel-discount/overview'},items:[]},{type:'category',label:'Laravel Excel Exporter',link:{type:'doc',id:'laravel-excel-exporter/overview'},items:[]}]}; export default sidebars;

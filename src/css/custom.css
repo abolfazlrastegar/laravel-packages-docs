@@ -1,0 +1,5 @@
+:root { --ifm-color-primary:#3157c8; --ifm-color-primary-dark:#294ab0; --ifm-color-primary-darker:#2646a7; --ifm-color-primary-darkest:#1f398a; --ifm-color-primary-light:#496bd0; --ifm-color-primary-lighter:#5575d4; --ifm-color-primary-lightest:#7892df; --ifm-code-font-size:92%; }
+html[dir='rtl'] body, html[dir='rtl'] .navbar, html[dir='rtl'] .menu, html[dir='rtl'] .theme-doc-markdown { text-align:right; }
+html[dir='rtl'] .menu__list { padding-right:0; }
+.markdown pre, .markdown code { direction:ltr; text-align:left; }
+.navbar__title { font-weight:700; }
