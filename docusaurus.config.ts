@@ -1,6 +1,6 @@
 import type { Config } from '@docusaurus/types';
 const config: Config = {
- title: 'Laravel Packages', tagline: 'Documentation for Laravel packages by Abolfazl Rastegar', favicon: 'img/favicon.ico',
+ title: 'Laravel Packages', tagline: 'Documentation for Laravel packages by Abolfazl Rastegar',
  url: 'https://docs.abolfazlrastegar.ir', baseUrl: '/', organizationName: 'abolfazlrastegar', projectName: 'laravel-packages-docs',
  onBrokenLinks: 'throw', onBrokenMarkdownLinks: 'warn',
  i18n: { defaultLocale: 'en', locales: ['en','fa'], localeConfigs: { en: {label:'English',direction:'ltr',htmlLang:'en-US'}, fa:{label:'فارسی',direction:'rtl',htmlLang:'fa-IR'} } },
